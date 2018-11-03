@@ -9,6 +9,8 @@ I am not planning to explain how the function works, but keep in mind that there
 
 The function has the same working than the real one, so does its prototype
 ```C
+#include "libft/include/ft_printf.h"
+
 int ft_printf(const char *format, ...);
 ```
 
@@ -32,3 +34,23 @@ As you expect there is not just the *%s* format, so here is a table of all the i
 | `f` | Print the floating point number | `double` |
 
 There are way more formats, but i am not listing them all as this wiki is just about introducing the function with a minimum of explanation. But keep in mind that this function also implements identifiers, precision, length modifier etc. So here is a link to understand the various combination and possibilities of this function: [printf format identifiers](https://www.lix.polytechnique.fr/~liberti/public/computing/prog/c/C/FUNCTIONS/format.html)
+
+## man ft_printf
+
+`ft_printf, ft_printf_fd, ft_printf_s, ft_vprintf, ft_vprintf_fd, ft_vprintf_s` are functions for formatted output conversion.
+
+```C
+int ft_printf(const char *format, ...);
+int ft_printf_fd(int fd, const char *format, ...);
+int ft_printf_s(char **buffer, const char *format, ...);
+
+int ft_vprintf(const char *format, va_list ap);
+int ft_vprintf_fd(int fd, const char *format, va_list ap);
+int ft_vprintf_s(char **buffer, const char *format, va_list ap);
+```
+
+The **ft_printf** and **ft_vprintf** functions writes the output to the standard output, while the **ft_printf_fd** and **ft_vprintf_fd** writes the output to the specified file descriptor. The **ft_printf_s** and **ft_vprintf_s** functions does not print anywhere they will instead store the output in a buffer `char **buffer`.
+
+The functions preceded by a **v** are equivalent by those who are not, except that they are called with a **va_list** instead of a variable number of arguments.
+
+The format string is a character string, beginning and ending in its initial shift state, if any. The format string is composed of zero or more directives: ordinary characters (not %), which are copied unchanged to the output stream; and conversion specifications, each of which results in fetching zero or more subsequent arguments. Each conversion specification is introduced by the character %,  and  ends  with  a conversion  specifier. In between there may be (in this order) zero or more flags, an optional minimum field width, an optional precision and an optional length modifier.
