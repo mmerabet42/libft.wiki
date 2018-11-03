@@ -19,4 +19,4 @@ int ft_print_matches(const char *subject, t_list *matches);
 
 The `ft_regex` function will perform a search on `subject` based on the `regex` pattern. If the search fails, the function returns -1, otherwise, if it succeeds, it returns the number of matched characters.
 
-For a full documention of this library can be found [here](https://www.github.com/mmerabet42/ft_regex)
+A full documention of this library can be found [here](https://www.github.com/mmerabet42/ft_regex)
