@@ -1,6 +1,6 @@
 # Rethinking regular expressions
 
-Regular expressions are an important aspect of parsing, and makes things so easy.
+Regular expressions are an important aspect of parsing, and they make things so easy.
 
 This function has been implemented in this library because of the [42sh](https://www.github.com/mmerabet42/42sh) project, which is mainly about parsing and lexing.
 
